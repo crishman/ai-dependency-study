@@ -55,10 +55,22 @@ table('versions', 10)
 assert [r['project'] for r in table('experience', 2)] == ['DeepFist', 'uzi']
 
 
+domains = table('domains', 17)
+assert [row['id'] for row in domains] == [f'D{i:02}' for i in range(1, 18)]
+assert len({row['project'] for row in domains}) == 17
+assert Counter(row['domain'] for row in domains) == {
+    'Model training': 2, 'Terminals': 5, 'Graphics': 2, 'Local inference': 2,
+    'Browsers': 3, 'Game physics': 1, 'Data parsing': 2,
+}
+
+
 class Report(HTMLParser):
     def __init__(self):
         super().__init__()
         self.ids, self.urls, self.groups = set(), [], Counter()
+        self.filters = {}
+        self.cards = {}
+        self.current = None
 
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
@@ -69,6 +81,17 @@ class Report(HTMLParser):
             self.urls.append(d['href'])
         if tag == 'li':
             self.groups[d['data-kind']] += 1
+            if d['data-kind'] == 'D':
+                self.current = d['id']
+                self.cards[self.current] = []
+        if tag == 'button' and 'data-k' in d:
+            self.filters[d['data-k']] = d['aria-pressed']
+        if tag == 'a' and self.current:
+            self.cards[self.current].append(d['href'])
+
+    def handle_endtag(self, tag):
+        if tag == 'li':
+            self.current = None
 
 
 html = (root / 'index.html').read_text(encoding='utf-8')
@@ -76,7 +99,9 @@ assert '%%' not in html
 doc = Report()
 doc.feed(html)
 doc.close()
-assert doc.groups == dict(X=2, N=40, B=20, S=20, A=20, U=16)
+assert doc.groups == dict(X=2, N=40, B=20, S=20, A=20, U=16, D=17)
+assert set(doc.filters) == {'X', 'NBS', 'N', 'B', 'S', 'A', 'U', 'D', 'XNBSUAD'}
+assert [k for k, v in doc.filters.items() if v == 'true'] == ['XNBSUAD']
 for link in doc.urls:
     assert link.startswith('https://') or (link.startswith('#') and link[1:] in doc.ids), link
 md = (root / 'REPORT.md').read_text(encoding='utf-8')
@@ -84,6 +109,18 @@ links = re.findall(r'\]\(([^)]+)\)', md)
 refs = [r['url'] for r in table('references', 133)]
 assert refs == [u for u in links if u.startswith('https://')]
 assert set(refs) <= set(doc.urls)
+for row in domains:
+    assert all(row[k] for k in ('decision', 'ai', 'url1'))
+    assert row['section'].startswith('s5-')
+    sources = []
+    for i in range(1, 5):
+        url = row[f'url{i}']
+        assert bool(url) == bool(row[f'label{i}'])
+        if url:
+            assert url in refs, url
+            sources.append(url)
+    assert doc.cards[row['id']] == ['#' + row['section'], *sources]
+print('Verified 17 domain cards across seven domains, their sources and collection filters.')
 openms = 'https://github.com/OpenMS/OpenMS/pull/'
 assert {u for u in refs if u.startswith(openms)} == {
     openms + str(i) for i in (8840, 8841, 8936, 8937, 8938, 8939, 8940, 8965)

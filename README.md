@@ -30,7 +30,7 @@ Bun removed 14 entries from a list of external build components. Calls to `mi_ma
 2. Compare [Bun's source notes and code links](data/bun16.csv) with the [DeepFist and uzi histories](data/experience.csv). These cases were considered separately from the core 80.
 3. Download the repository and run `python3 tools/check.py` from its root with Python 3.9 or later. The offline checker uses only the standard library. It checks tables, annotations, internal links and counts. External sources still require inspection.
 
-Download and open [index.html](index.html) locally to search the case cards. On GitHub, read the [Markdown report](REPORT.md). Its [source index](data/references.csv) contains 133 citations organized by section.
+Download and open [index.html](index.html) locally to search all 135 cards. Select **Domain case studies** for the [17 project cards](data/domains.csv) from section 05. They cover seven domains and overlap with other collections. The core collection still contains 80 histories. On GitHub, read the [Markdown report](REPORT.md). Its [source index](data/references.csv) contains 133 citations organized by section.
 
 ## Citation and corrections
 

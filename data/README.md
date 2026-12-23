@@ -20,6 +20,7 @@ The `ai` field describes evidence such as Claude Code mentions, pull request or 
 
 | File | Unit and key fields |
 |---|---|
+| [domains.csv](domains.csv) | D01–D17 cover the projects discussed in section 05. Each card records the domain, project, decision, evidence of AI involvement and a section anchor in index.html. Each numbered label pairs with a source URL. Two cards can describe different roles in one integration, as with Loom and Spindle. These cards do not increase the core count of 80. |
 | [adr20.csv](adr20.csv) | One proposal. The pre-exclusion order is `rank`. The opening body in `archive` can be text, empty or missing. The fields `forecast`, `influence` and `ai_exit` assess expectations of future replacement, influence on the decision and AI's role in that future switch. The field `ai_role` can refer to other work. See `result` and `assessment` for interpretation. |
 | [bun16.csv](bun16.csv) | One component in Bun's announcement. The previous path is `old_build_key`. Both inline and webkit lay outside the build list. The field `explicit_derivation` records whether authors identified the source of the implementation, portions of it or parsing rules. |
 | [experience.csv](experience.csv) | X01 and X02. Prior experience, adoption, agent role, limitations and five source links per project. |
