@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the project report. Codex conducted the research. See AI-USAGE.md for roles and limitations."
+type: dataset
+license: CC-BY-4.0
+title: "AI Dependency Study — Data and Annotations"
+authors:
+  - name: "AI Dependency Study"
+version: "1.0.0"
+preferred-citation:
+  type: report
+  license: CC-BY-4.0
+  title: "AI and Software Dependencies. Evidence from Open-Source Projects"
+  authors:
+    - name: "AI Dependency Study"
+  year: 2026
+  version: "1.0.0"
+  notes: "OpenAI Codex conducted the research. Claude Code provided targeted second opinions. Editorial review in separate sessions by Opus 5.5, Fable 5.2 and Astra 6.3. Research direction and editorial decisions by crishman."

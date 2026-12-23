@@ -1,0 +1,21 @@
+author,cutoff_exclusive,repo,url,opened,merged,title
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/5,2026-07-06T09:10:16Z,2026-07-06T10:50:41Z,"Lightning strikes on the 3D globe (Blitzortung, ad-free)"
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/7,2026-07-07T20:55:17Z,2026-07-09T23:56:27Z,"Fix lightning proximity alert: read fresh strikes, not hour-old data"
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/10,2026-07-08T12:35:47Z,2026-07-08T17:17:25Z,Day/night terminator on the 3D globe
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/11,2026-07-08T12:36:07Z,2026-07-08T23:05:15Z,"Restore the 2D Map panel (as ""2D Map"")"
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/12,2026-07-09T03:41:06Z,2026-07-09T11:37:58Z,Responsive Panadapter header toolbar
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/13,2026-07-09T04:47:13Z,2026-07-09T11:38:40Z,2D Map callsign marker: pin with photo in the hole
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/14,2026-07-09T09:22:45Z,2026-07-09T11:41:35Z,3D Globe: ionospheric skip (hops) + D/E/F layer glow
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/15,2026-07-09T10:08:54Z,2026-07-09T11:43:31Z,feat(units): app-wide metric/imperial distance toggle
+n9bc,2026-07-11,N8SDR1/SDRLoggerPlus,https://github.com/N8SDR1/SDRLoggerPlus/pull/16,2026-07-09T10:42:36Z,2026-07-09T11:37:32Z,"fix(logentry): spot frequency is kHz, not Hz (was showing 0.014 MHz)"
+vtmocanu,2026-07-03,kpetremann/mqtt-exporter,https://github.com/kpetremann/mqtt-exporter/pull/120,2026-01-21T18:56:59Z,2026-01-23T08:36:01Z,feat(helm): add support for Kubernetes Secret references in MQTT auth
+vtmocanu,2026-07-03,vfarcic/dot-ai-stack,https://github.com/vfarcic/dot-ai-stack/pull/2,2026-01-26T09:24:23Z,2026-01-28T03:22:02Z,feat: add configurable debounceWindowSeconds and resyncIntervalMinutes
+vtmocanu,2026-07-03,vfarcic/dot-ai-stack,https://github.com/vfarcic/dot-ai-stack/pull/3,2026-02-02T12:23:19Z,2026-02-02T17:11:48Z,fix(chart): add condition field to optional dependencies
+vtmocanu,2026-07-03,kpetremann/mqtt-exporter,https://github.com/kpetremann/mqtt-exporter/pull/129,2026-02-10T19:37:43Z,2026-02-10T19:46:45Z,fix(chart): re-add MQTT_IGNORED_TOPICS env var to deployment template
+vtmocanu,2026-07-03,mogenius/renovate-operator,https://github.com/mogenius/renovate-operator/pull/120,2026-02-12T12:43:23Z,2026-02-12T13:14:06Z,feat(chart): add interval option to ServiceMonitor
+vtmocanu,2026-07-03,mogenius/renovate-operator,https://github.com/mogenius/renovate-operator/pull/239,2026-04-01T18:38:31Z,2026-04-02T11:26:36Z,feat: show PR activity per run in operator UI
+vtmocanu,2026-07-03,gianlucam76/k8s-cleaner,https://github.com/gianlucam76/k8s-cleaner/pull/556,2026-04-03T10:18:03Z,2026-04-05T07:03:26Z,feat: embedded web dashboard for scan results and on-demand triggers
+vtmocanu,2026-07-03,pocket-id/pocket-id,https://github.com/pocket-id/pocket-id/pull/1413,2026-04-08T09:07:33Z,2026-04-08T19:01:34Z,fix(storage): strip Root prefix from S3 List() returned paths
+vtmocanu,2026-07-03,mogenius/renovate-operator,https://github.com/mogenius/renovate-operator/pull/288,2026-04-14T16:32:28Z,2026-04-15T05:15:44Z,fix(operator): honor OS theme changes and allow returning to system theme
+vtmocanu,2026-07-03,mogenius/renovate-operator,https://github.com/mogenius/renovate-operator/pull/289,2026-04-15T06:51:15Z,2026-04-15T14:08:11Z,fix(operator): persist dashboard stat-badge filter across reloads
+vtmocanu,2026-07-03,agent-sh/agnix,https://github.com/agent-sh/agnix/pull/915,2026-05-14T08:41:28Z,2026-05-14T20:36:50Z,feat: add [[overrides]] for per-file rule suppression (#909)

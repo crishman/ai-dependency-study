@@ -1,0 +1,3 @@
+author,cutoff_exclusive,url,sha256,hits
+n9bc,2026-07-11,https://api.github.com/search/issues?q=is%3Apr+is%3Amerged+author%3An9bc+created%3A%3C2026-07-11+sort%3Acreated-asc&per_page=100,ad0a9e6b938929332949f8a495c1045bf9bbdec6c5bdd6c8e4db2d5b6db5015a,9
+vtmocanu,2026-07-03,https://api.github.com/search/issues?q=is%3Apr+is%3Amerged+author%3Avtmocanu+created%3A%3C2026-07-03+sort%3Acreated-asc&per_page=100,94a7b77650c6a4f10facb72e038b6a7782405bbf76d457a276909168b282183f,44

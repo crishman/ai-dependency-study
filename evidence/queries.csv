@@ -1,0 +1,36 @@
+index,request
+Q2.21,https://api.github.com/search/issues?q=is:issue repo:ClickHouse/ClickHouse repo:OSGeo/gdal repo:QGIS/QGIS repo:godotengine/godot-proposals repo:duckdb/duckdb created:2023-01-01..2024-12-31 in:title add OR support file OR path OR JSON OR CSV OR format&per_page=100&sort=created&order=asc
+Q2.22,https://api.github.com/search/issues?q=is:issue repo:rust-lang/cargo repo:astral-sh/ruff repo:astral-sh/uv repo:apache/datafusion repo:nushell/nushell repo:BurntSushi/ripgrep created:2023-01-01..2024-12-31 in:title add OR support file OR path OR JSON OR CSV OR format&per_page=100&sort=created&order=asc
+Q2.23,https://api.github.com/search/issues?q=is:issue repo:systemd/systemd repo:curl/curl repo:php/php-src repo:libarchive/libarchive created:2023-01-01..2024-12-31 in:title add OR support file OR path OR JSON OR CSV OR format&per_page=100&sort=created&order=asc
+Q2.24,https://api.github.com/search/issues?q=is:issue repo:pandas-dev/pandas repo:python/cpython repo:nodejs/node repo:denoland/deno created:2023-01-01..2024-12-31 in:title add OR support file OR path OR JSON OR CSV OR format&per_page=100&sort=created&order=asc
+Q2.25,https://api.github.com/search/issues?q=is:issue repo:pandas-dev/pandas repo:python/cpython repo:nodejs/node repo:denoland/deno created:2026-01-01..2026-06-30 in:title add OR support file OR path OR JSON OR CSV OR format&per_page=100&sort=created&order=asc
+Q2.26,"https://api.github.com/search/issues?q=is:pr created:2025-01-01..2026-11-30 in:title,body ""remove dependencies"" ""Claude Code"" language:Rust&per_page=100&sort=created&order=asc"
+Q2.27,"https://api.github.com/search/issues?q=is:pr created:2025-01-01..2026-11-30 in:title,body ""remove dependencies"" ""Claude Code"" language:C++&per_page=100&sort=created&order=asc"
+Q2.28,"https://api.github.com/search/issues?q=is:pr created:2025-01-01..2026-11-30 in:title,body ""replace custom"" ""library"" language:C++&per_page=100&sort=created&order=asc"
+Q2.29,"https://api.github.com/search/issues?q=is:pr created:2025-01-01..2026-11-30 in:title,body ""remove dependency"" ""Claude Code"" language:C&per_page=100&sort=created&order=asc"
+Q3.54,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:C++ created:2025-01-01..2026-11-30 ""replace custom""&per_page=100&sort=created&order=asc"
+Q3.55,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:Rust created:2025-01-01..2026-11-30 ""replace custom""&per_page=100&sort=created&order=asc"
+Q3.56,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:C created:2025-01-01..2026-11-30 ""replace custom""&per_page=100&sort=created&order=asc"
+Q3.57,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:Python created:2025-01-01..2026-11-30 ""replace custom""&per_page=100&sort=created&order=asc"
+Q3.58,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:JavaScript created:2025-01-01..2026-11-30 ""replace custom""&per_page=100&sort=created&order=asc"
+Q3.59,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:C++ created:2025-01-01..2026-11-30 ""remove dependency""&per_page=100&sort=created&order=asc"
+Q3.60,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:Rust created:2025-01-01..2026-11-30 ""remove dependency""&per_page=100&sort=created&order=asc"
+Q3.61,"https://api.github.com/search/issues?q=is:pr is:merged in:title language:C created:2025-01-01..2026-11-30 ""remove dependency""&per_page=100&sort=created&order=asc"
+Q3.62,"https://api.github.com/search/issues?q=repo:nodejs/node is:issue created:2026-01-01..2026-09-20 in:title ""path""&per_page=100&sort=created&order=asc"
+Q3.63,"https://api.github.com/search/issues?q=repo:php/php-src is:issue created:2024-01-01..2024-12-30 in:title ""file""&per_page=100&sort=created&order=asc"
+Q11.0,https://api.github.com/search/issues?q=repo:servo/servo is:pr bincode created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q11.1,https://api.github.com/search/issues?q=repo:firecracker-microvm/firecracker is:pr bincode created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q11.2,https://api.github.com/search/issues?q=repo:anza-xyz/agave is:pr wincode blockstore created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q11.3,https://api.github.com/search/issues?q=repo:sonesuke/oboyu is:pr ftfy created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q11.4,https://api.github.com/search/issues?q=repo:inertialabsxyz/atar is:pr base64 created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q11.5,https://api.github.com/search/issues?q=repo:davestj/scastd is:pr curl created:2025-01-01..2026-12-21&per_page=100&sort=created&order=asc
+Q13.0,"https://api.github.com/search/issues?q=repo:OpenMS/OpenMS is:pr ""Qt"" ""Claude Code"" in:body created:2025-03-01..2026-12-21&per_page=100&sort=created&order=asc"
+Q13.1,"https://api.github.com/search/issues?q=repo:OpenMS/OpenMS is:pr ""remove Qt"" in:title created:2025-03-01..2026-12-21&per_page=100&sort=created&order=asc"
+Q13.2,"https://api.github.com/search/issues?q=repo:tenzir/tenzir is:pr ""Claude Code"" ""dependency"" in:body created:2025-10-01..2026-12-21&per_page=100&sort=created&order=asc"
+Q13.3,"https://api.github.com/search/issues?q=repo:inertialabsxyz/atar is:pr in:title ""replace""&per_page=100&sort=created&order=asc"
+Q13.4,"https://api.github.com/search/issues?q=repo:SignalK/SensESP is:pr ""FastLED"" in:title,body&per_page=100&sort=created&order=asc"
+Q13.5,"https://api.github.com/search/issues?q=repo:sonesuke/oboyu is:pr ""Japanese"" ""ftfy""&per_page=100&sort=created&order=asc"
+Q13.6,"https://api.github.com/search/issues?q=repo:ClickHouse/ClickHouse is:pr ""plain_rewritable"" ""snapshot"" in:title created:2026-09-01..2026-12-21&per_page=100&sort=created&order=asc"
+Q14.55,"https://api.github.com/search/issues?q=repo:OpenMS/OpenMS is:issue in:title ""Qt"" ""core"" created:<2026-03-21&per_page=100&sort=created&order=asc"
+Q14.56,"https://api.github.com/search/issues?q=repo:OpenMS/OpenMS is:pr in:title ""Qt"" created:2026-03-05..2026-03-31&per_page=100&sort=created&order=asc"
+Q14.57,"https://api.github.com/search/issues?q=repo:OpenMS/OpenMS is:pr in:title,body ""cpp-httplib""&per_page=100&sort=created&order=asc"

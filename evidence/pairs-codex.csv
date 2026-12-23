@@ -1,0 +1,26 @@
+﻿summer,autumn,operation,boundary,platforms,prior_stack,freedom,independent,masked,basis
+K64dfc86d,K0b136542,no,no,unknown,no,unknown,yes,yes,F04 × F01. The plain output must retain a key with a null value in JSONL. S3 must bypass JSON to build a table from a schema. Even null serves different purposes.
+K6801c455,K9ecbcfa9,no,no,unknown,unknown,unknown,yes,yes,F06 × F12. The dialog creates a missing directory when saving a script. The panel must open files in an existing directory while suppressing import.
+K6eb481cd,K55d5e353,no,no,unknown,unknown,unknown,no,yes,F07 × F02. The summer format extracts names and a free-form tail from a text line. Shapefile joins geometry and attributes from separate files.
+K6eb481cd,K5e578b96,no,unknown,unknown,unknown,unknown,no,yes,F07 × F03. Both read tabular text. Whitespace runs with a trailing field or character positions determine boundaries. Accepting one operation does not test the other.
+K6eb481cd,K65ec7917,no,no,unknown,unknown,unknown,no,yes,F07 × F05. Command output requires a free-form tail. CSV needs delimiter and decimal comma detection in an existing format.
+K6eb481cd,K7a49f048,no,no,unknown,unknown,unknown,no,yes,F07 × F08. Command output splits fields on whitespace. Existing CSV and TSV readers skip whole lines by prefix.
+K6eb481cd,K7af581bc,no,no,unknown,unknown,unknown,yes,yes,F07 × F09. The input format builds table rows from a command stream. SQL functions extract leaves from one field in each row.
+K6eb481cd,K9cc71e49,no,no,unknown,unknown,unknown,no,yes,F07 × F11. The stdin reader must identify a header and free-form tail. A workbook requires sheet and range selection and cell typing.
+K6eb481cd,Kc0365c42,no,no,unknown,unknown,unknown,yes,yes,F07 × F13. Field extraction from command output and physical storage of JSON paths operate at different layers.
+K6eb481cd,Kcaad07af,no,no,unknown,no,no,yes,yes,F07 × F15. Reading a command stream excludes writing. GeoPackage requires both directions and SQLite layer registration.
+K6eb481cd,Kd4b10c93,no,no,unknown,unknown,unknown,no,yes,F07 × F16. Whitespace columns and varied geometry objects require different record termination and error rules.
+K6eb481cd,Kea2a9c7d,no,no,unknown,unknown,unknown,no,yes,F07 × F17. A text header and line tail say nothing about decoding nodes and links in PBF blocks.
+K6eb481cd,Kf4510990,no,no,unknown,no,no,no,yes,F07 × F18. A header and line remainder differ from a YAML tree of mappings and nested values.
+K918158ec,K9ecbcfa9,no,no,unknown,unknown,unknown,yes,yes,"F10 × F12. The generator collects files for translation. The panel must display files without importing them, including later additions."
+Kc18e80f1,K55d5e353,no,no,unknown,unknown,unknown,no,yes,F14 × F02. Canonicalization returns a document. Shapefile combines files into geometries and attributes.
+Kc18e80f1,K5e578b96,no,no,unknown,unknown,unknown,no,yes,F14 × F03. Ordering JSON objects preserves the document. Positional reading infers column types from text.
+Kc18e80f1,K65ec7917,no,no,unknown,unknown,unknown,no,yes,F14 × F05. A SQL function defines a canonical object representation. The CSV change concerns recognizing delimiters and numbers.
+Kc18e80f1,K7a49f048,no,no,unknown,unknown,unknown,no,yes,F14 × F08. JSON normalization and CSV or TSV line filtering differ in both inputs and outputs.
+Kc18e80f1,K7af581bc,no,unknown,unknown,unknown,unknown,yes,yes,F14 × F09. Both concern SQL functions over JSON. One returns an ordered document. The other projects leaves with optional subtree exclusions.
+Kc18e80f1,K9cc71e49,no,no,unknown,unknown,unknown,no,yes,F14 × F11. A JSON representation for comparison involves neither sheet selection nor mapping workbook cell types to a table.
+Kc18e80f1,Kc0365c42,no,no,unknown,unknown,unknown,yes,yes,F14 × F13. A canonical string serves cross-system comparison. Sparse streams change physical storage while retaining read semantics.
+Kc18e80f1,Kcaad07af,no,no,unknown,no,no,yes,yes,F14 × F15. Canonical JSON strings and bidirectional use of a spatial SQLite container require different interfaces.
+Kc18e80f1,Kd4b10c93,no,no,unknown,unknown,unknown,no,yes,F14 × F16. One operation emits canonical JSON. The other consumes GeoJSON streams and must continue within an error tolerance.
+Kc18e80f1,Kea2a9c7d,no,no,unknown,unknown,unknown,no,yes,F14 × F17. Document canonicalization and extracting linked entities from PBF blocks produce different outputs.
+Kc18e80f1,Kf4510990,no,no,unknown,no,no,no,yes,F14 × F18. A canonical JSON string and a table derived from YAML mappings require different transformation directions.

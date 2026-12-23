@@ -1,0 +1,35 @@
+id,lang,family,url,created,origin,title
+N07,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/110213,2026-07-13T06:02:11Z,4,Canonicalize json
+N08,cpp,files,https://github.com/godotengine/godot-proposals/issues/15112,2026-07-03T03:33:02Z,4,"Improve EditorFileSystem/FileSystemDock API with explicit file creation, removal, modification and movement signals"
+N09,cpp,files,https://github.com/godotengine/godot-proposals/issues/15272,2026-07-27T09:38:49Z,4,POT Translation Template Generation Tool File Selector should allow selecting Folders recursively
+N10,cpp,files,https://github.com/godotengine/godot-proposals/issues/15396,2026-08-17T17:12:03Z,4,Replace “Open in File Manager” on the web editor with “Download”
+N11,cpp,files,https://github.com/qgis/QGIS/issues/67404,2026-09-11T18:01:39Z,4,Drag a folder from Browser into QGIS automatic Load as Group
+N12,cpp,data,https://github.com/qgis/QGIS/issues/67405,2026-09-11T18:25:16Z,4,Save/export Virtual Raster and a definition file and not a Geotiff
+N13,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/121416,2026-09-21T18:21:03Z,4,Implement compact snapshot files for `plain_rewritable` disks to speed up initialization and updates.
+N14,rust,data,https://github.com/astral-sh/uv/issues/20509,2026-07-18T08:40:34Z,4,Support `--output-format=json` for `uv python`
+N15,rust,files,https://github.com/BurntSushi/ripgrep/issues/3459,2026-07-01T22:03:02Z,4,Read input paths from a file or stdin
+N16,rust,data,https://github.com/zed-industries/zed/issues/62006,2026-07-31T14:37:24Z,4,Allow referencing spreadsheet and other binary files in the agent chat
+N17,rust,files,https://github.com/rust-lang/cargo/issues/17309,2026-08-05T13:28:40Z,4,Support custom remapping rules with trim-paths for `bootstrap`
+N18,rust,files,https://github.com/apache/datafusion/issues/24944,2026-09-04T07:49:45Z,4,Add Ability to Eagerly Prune Parquet Files for Better Statistics
+N19,other,files,https://github.com/nodejs/node/issues/61258,2026-01-03T02:39:06Z,Q2.25.1,`path.escapeGlob`
+N20,other,data,https://github.com/python/cpython/issues/144001,2026-01-18T14:41:17Z,Q2.25.52,Add the ignorechars parameter in the Base64 decoder
+N21,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/45068,2023-01-09T15:50:10Z,Q2.21.22,Aggregate function for merging JSON objects
+N22,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/45130,2023-01-10T17:28:27Z,Q2.21.27,S2 compression for Parquet files
+N23,cpp,files,https://github.com/OSGeo/gdal/issues/7049,2023-01-10T17:54:51Z,Q2.21.28,Support several rasters in gdal_contour
+N24,cpp,data,https://github.com/godotengine/godot-proposals/issues/6089,2023-01-12T04:42:11Z,Q2.21.35,Add a `TARReader`
+N25,cpp,files,https://github.com/duckdb/duckdb/issues/5897,2023-01-12T21:27:41Z,Q2.21.37,Support `**` in parquet_scan
+N26,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/45306,2023-01-16T11:50:52Z,Q2.21.53,Support syslog datetime format in parseDateTimeBestEffort()
+N27,cpp,data,https://github.com/ClickHouse/ClickHouse/issues/45326,2023-01-16T16:06:23Z,Q2.21.57,Support fixed length binary in Parquet format
+N28,cpp,data,https://github.com/qgis/QGIS/issues/51493,2023-01-16T23:35:56Z,Q2.21.59,Add gpsd json support for improve accuracy
+N29,cpp,data,https://github.com/godotengine/godot-proposals/issues/6159,2023-01-23T20:50:16Z,Q2.21.92,Provide a xmp_json_ld metadata editor and storage
+N30,rust,data,https://github.com/astral-sh/ruff/issues/1530,2023-01-01T15:10:59Z,Q2.22.2,[Feature request] Support `.editorconfig`
+N31,rust,files,https://github.com/apache/datafusion/issues/4850,2023-01-08T10:31:54Z,Q2.22.33,Support `select .. from 'data.parquet'` files in SQL from any `SessionContext` (optionally)
+N32,rust,data,https://github.com/apache/datafusion/issues/4891,2023-01-13T15:37:51Z,Q2.22.53,Serialize/Deserialize substrait protobuf bytes without reading/writing to file
+N33,rust,files,https://github.com/astral-sh/ruff/issues/1853,2023-01-13T16:45:27Z,Q2.22.55,Support linting for python files without extension
+N34,rust,files,https://github.com/apache/datafusion/issues/4909,2023-01-14T22:04:42Z,Q2.22.60,Read multiple files/folders using `read_csv`
+N35,rust,files,https://github.com/apache/datafusion/issues/4913,2023-01-15T09:40:33Z,Q2.22.61,Support Describe FILE in datafusion-cli
+N36,rust,files,https://github.com/apache/datafusion/issues/4986,2023-01-19T15:12:35Z,Q2.22.84,DataFrame write api should accept Overwrite option when the file already exist
+N37,c,data,https://github.com/php/php-src/issues/10222,2023-01-04T20:24:30Z,Q2.23.3,Add stream context metadata options for compress.zlib:// protocol wrapper so that original mtime and name can be given
+N38,c,files,https://github.com/systemd/systemd/issues/26896,2023-03-20T05:11:22Z,Q2.23.86,Support UpheldBy in Install section for symlinks in .upholds directory
+N39,other,data,https://github.com/pandas-dev/pandas/issues/50528,2023-01-02T14:20:33Z,Q2.24.1,API add `date_format` to read_csv
+N40,other,files,https://github.com/python/cpython/issues/101000,2023-01-12T19:38:44Z,Q2.24.44,Add os.path.splitroot() function

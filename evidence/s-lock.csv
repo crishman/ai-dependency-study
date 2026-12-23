@@ -1,0 +1,18 @@
+id,lang,origin,url,created,merged,title
+S04,cpp,Q2.27.36,https://github.com/SignalK/SensESP/pull/837,2026-01-09T12:21:23Z,2026-01-09T15:42:01Z,chore: replace FastLED dependency with minimal CRGB implementation
+S05,cpp,Q2.27.39,https://github.com/tenzir/tenzir/pull/5671,2026-01-19T14:43:55Z,2026-05-07T07:27:41Z,Replace fastfloat dependency with std::from_chars
+S06,cpp,Q2.27.72,https://github.com/OpenMS/OpenMS/pull/8840,2026-03-05T12:51:45Z,2026-03-05T13:57:20Z,Replace Qt headers with STL/Boost equivalents
+S07,cpp,Q2.28.52,https://github.com/pitchgrid-io/scalatrix/pull/3,2025-05-25T00:20:29Z,2025-05-28T10:40:25Z,Replace Eigen with linear solver
+S08,cpp,Q2.28.66,https://github.com/timthirion/Quasivibe/pull/10,2025-06-24T00:08:04Z,2025-06-24T00:10:20Z,Replace custom JSON parser with nlohmann/json library
+S09,cpp,Q2.28.90,https://github.com/BOINC/boinc/pull/6478,2025-08-09T01:23:09Z,2025-08-11T13:34:47Z,[wrapper] replace custom and outdated regexp library with the standard one from the STL
+S10,cpp,Q3.54.0,https://github.com/4C-multiphysics/4C/pull/233,2025-01-09T17:27:19Z,2025-01-10T19:35:05Z,Replace custom cubic spline interpolation and polynomial implementation from mat_electrode
+S11,cpp,Q3.54.47,https://github.com/davestj/scastd/pull/12,2025-08-09T06:27:51Z,2025-08-09T06:28:00Z,Replace custom sockets with libcurl
+S12,rust,Q2.26.15,https://github.com/Idein/gatekeeper/pull/72,2025-06-25T04:01:37Z,2025-06-26T08:05:10Z,Replace deprecated failure crate with thiserror
+S13,rust,Q2.26.74,https://github.com/johnhkchen/my-little-soda/pull/147,2025-08-21T18:28:58Z,2025-08-21T18:29:03Z,[ARCH-1] Replace Git Shell Commands with git2 Library
+S14,rust,Q3.55.1,https://github.com/kpcyrd/apt-swarm/pull/20,2025-01-10T00:17:59Z,2025-01-15T19:14:53Z,Replace sled with custom storage code
+S15,rust,Q3.55.49,https://github.com/anatoly-chichikov/checkers-rs/pull/10,2025-06-01T15:01:33Z,2025-06-01T15:15:06Z,refactor: Replace custom Gemini client with rust-genai library and ad…
+S16,rust,Q3.55.58,https://github.com/inertialabsxyz/atar/pull/2,2025-06-23T16:41:25Z,2025-06-23T16:41:32Z,refactor: replace custom encode_base64 with base64 crate
+S17,c,Q2.29.66,https://github.com/mtklein/iv2d/pull/19,2026-02-28T12:33:54Z,2026-02-28T12:49:59Z,Remove SDL dependency from gold
+S18,c,Q2.29.87,https://github.com/ackmudhistoricalarchive/acktng/pull/780,2026-03-19T16:09:13Z,2026-03-19T16:09:23Z,"Remove curl dependency, replace with POSIX socket implementation"
+S19,other,Q3.57.86,https://github.com/sonesuke/oboyu/pull/83,2025-05-31T12:23:33Z,2025-05-31T12:24:14Z,Reduce maintenance cost by replacing custom Japanese text processing with proven libraries
+S20,other,Q3.57.95,https://github.com/Roy-Kid/molpy/pull/2,2025-06-11T14:05:32Z,2025-06-11T14:27:07Z,Replace custom dictionary structures with xarray

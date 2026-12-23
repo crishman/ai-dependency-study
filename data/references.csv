@@ -1,0 +1,113 @@
+﻿section,label,url
+Build or adopt a library?,SensESP,https://github.com/SignalK/SensESP/pull/837
+Build or adopt a library?,atar,https://github.com/inertialabsxyz/atar/pull/2
+Build or adopt a library?,gave way to packages,https://github.com/inertialabsxyz/atar/pull/3
+What a migration costs,goal of building pyOpenMS without Qt,https://github.com/OpenMS/OpenMS/issues/6162
+What a migration costs,standard C++ regular expressions and file streams (#8840),https://github.com/OpenMS/OpenMS/pull/8840
+What a migration costs,networking to libcurl (#8841),https://github.com/OpenMS/OpenMS/pull/8841
+What a migration costs,JSON handling in OMSFileLoad to nlohmann/json (#8936),https://github.com/OpenMS/OpenMS/pull/8936
+What a migration costs,std::chrono for dates and times (#8937),https://github.com/OpenMS/OpenMS/pull/8937
+What a migration costs,std::filesystem for file operations (#8938),https://github.com/OpenMS/OpenMS/pull/8938
+What a migration costs,Boost.Process for launching programs (#8939),https://github.com/OpenMS/OpenMS/pull/8939
+What a migration costs,the string API (#8940),https://github.com/OpenMS/OpenMS/pull/8940
+What a migration costs,adapted callers and removed the core library’s link to Qt (#8965),https://github.com/OpenMS/OpenMS/pull/8965
+Did the prospect of an easier exit matter?,Bazel,https://github.com/bazelbuild/proposals/pull/402
+Did the prospect of an easier exit matter?,discussion,https://github.com/bazelbuild/bazel/discussions/25537#discussioncomment-12539058
+Bun · replacements in a release,Bun 1.5 release notes,https://bun.com/blog/release-notes/bun-v1.5.0
+Bun · replacements in a release,Bun 1.4 build list of external components,https://github.com/oven-sh/bun/blob/bun-v1.4.0/scripts/build/deps/index.ts
+Bun · replacements in a release,Version 1.5,https://github.com/oven-sh/bun/blob/bun-v1.5.0/scripts/build/deps/index.ts
+Bun · replacements in a release,The mi_malloc call survived,https://github.com/oven-sh/bun/blob/bun-v1.5.0/src/malloc/capi.rs#L111-L115
+Bun · replacements in a release,Anthropic acquired Bun,https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone
+Bun · replacements in a release,adaptations to bunx for Claude,https://github.com/oven-sh/bun/pull/29428
+Bun · replacements in a release,compiler checks using Claude Code,https://github.com/oven-sh/bun/pull/45631
+Bun · replacements in a release,Bun's founder described,https://bun.com/blog/bun-in-rust
+GitHub Copilot · what shipped,GitHub,https://github.blog/ai-and-ml/generative-ai/migrating-the-github-copilot-runtime-to-rust-using-copilot/
+OpenAI · a choice before adoption,OpenAI,https://openai.com/index/harness-engineering/
+ClickHouse and simdjson,specified when ClickHouse could return upstream,https://github.com/ClickHouse/ClickHouse/pull/114379#issuecomment-5258602189
+ClickHouse and simdjson,kept its fork,https://github.com/ClickHouse/simdjson/pull/11
+ClickHouse and simdjson,Avogar proposed two options,https://github.com/ClickHouse/ClickHouse/pull/115660#issuecomment-5361485868
+ClickHouse and simdjson,Alexey Milovidov favored changing simdjson,https://github.com/ClickHouse/ClickHouse/pull/115660#issuecomment-5362167625
+ClickHouse and simdjson,the ClickHouse AI agent,https://clickhouse.com/blog/meet-groeneai-our-autonomous-contributor-to-clickhouse
+ClickHouse and simdjson,point out the convenience of the existing fork,https://github.com/ClickHouse/ClickHouse/pull/115660#issuecomment-5362299495
+ClickHouse and simdjson,ported the patch between versions,https://github.com/ClickHouse/simdjson/pull/9
+ClickHouse and simdjson,declined the upstream change,https://github.com/simdjson/simdjson/pull/2907#issuecomment-6427527884
+"Who proposed, decided and verified?",An agent recommended Box2D,https://github.com/SeoJunLee-code/kiln/blob/6c08ecafe9e450e60eae89c0ad20bea1a4bd6102/HANDOFF.md#L34-L40
+"Who proposed, decided and verified?",the record credits the user with making it the default,https://github.com/SeoJunLee-code/kiln/blob/2a849e55ab5b1d96032e1201ba21eeddb31eaacd/HANDOFF.md#L23
+"Who proposed, decided and verified?",Claude implemented the decision,https://github.com/SeoJunLee-code/kiln/pull/284
+"Who proposed, decided and verified?",the coordinator chose a single-threaded build,https://github.com/SeoJunLee-code/kiln/pull/289
+04 · What the developers knew and what they delegated,says he does not read Rust,https://blog.senko.net/ai-is-building-me-a-web-browser
+04 · What the developers knew and what they delegated,left the language choice to the agent,https://github.com/senko/swb/blob/07126da0a562bb5a753913ed7d87fb34e4bdae42/docs/adr/0002-language-rust.md#L8-L29
+04 · What the developers knew and what they delegated,tested the browser on websites,https://github.com/senko/swb/blob/605402dc68366d3695fd9d5d7c819740b6e5a0e5/docs/devlog.md#L203-L208
+04 · What the developers knew and what they delegated,used FFmpeg in 2014,https://github.com/senko/python-video-converter/blob/0cad6b0ec16e345da56f36f06b7a19bc5278d117/README.md#L7-L10
+04 · What the developers knew and what they delegated,SWB decision record,https://github.com/senko/swb/blob/605402dc68366d3695fd9d5d7c819740b6e5a0e5/docs/adr/0047-media-playback.md#L905-L918
+04 · What the developers knew and what they delegated,specified libghostty in advance,https://github.com/senko/sat/blob/d7bfa57ab374f3cc5f7d2b90de380f632142eb2e/docs/adr/0003-terminal-engine.md#L5-L35
+04 · What the developers knew and what they delegated,Andreas Kling,https://ladybird.org/posts/fork/
+04 · What the developers knew and what they delegated,directed the port and required byte-for-byte agreement,https://ladybird.org/posts/adopting-rust/
+DeepFist · a radio amateur builds a Morse code decoder,account of taking up amateur radio,https://github.com/n9bc/n9bc.github.io/blob/157ea8d5ecb4353377406ce1aec7bd29a5f23f7b/about.html
+DeepFist · a radio amateur builds a Morse code decoder,outlined the project before the training code appeared,https://github.com/n9bc/DeepFist/blob/7538fdd237a2d1954bd6729d7fa7c4fc7aff91d5/README.md#L10-L31
+DeepFist · a radio amateur builds a Morse code decoder,synthetic data preparation,https://github.com/n9bc/DeepFist/commit/5c63f6fcecf543138c9796ab42ce5f56e283c4c4
+DeepFist · a radio amateur builds a Morse code decoder,streaming decoding,https://github.com/n9bc/DeepFist/commit/28a3d354b4863786f8ea990f3894711d0bccb8b4
+DeepFist · a radio amateur builds a Morse code decoder,"added optional DeepFist support, disabled by default",https://github.com/aethersdr/AetherSDR/blob/e944ec491daee9b7fa43437c447dafe562eee165/docs/deepfist-cw-backend.md#L27-L39
+DeepFist · a radio amateur builds a Morse code decoder,could load the model,https://github.com/aethersdr/AetherSDR/blob/86e90afceaa145ca6a86cb713dd8076fd0dea059/docs/deepfist-cw-backend.md#L28-L39
+DeepFist · a radio amateur builds a Morse code decoder,connected its output to the live contacts list,https://github.com/aethersdr/AetherSDR/pull/7226
+DeepFist · a radio amateur builds a Morse code decoder,The feature remained in December,https://github.com/aethersdr/AetherSDR/blob/9040a4dd24d1992db8e7cf571ea8d20133d108a9/docs/deepfist-cw-backend.md#L22-L28
+DeepFist · a radio amateur builds a Morse code decoder,still defaults to ggmorse,https://github.com/aethersdr/AetherSDR/blob/9040a4dd24d1992db8e7cf571ea8d20133d108a9/docs/deepfist-cw-backend.md#L1-L11
+DeepFist · a radio amateur builds a Morse code decoder,model weights,https://github.com/aethersdr/AetherSDR/blob/9040a4dd24d1992db8e7cf571ea8d20133d108a9/src/core/CwModelAssets.cpp#L26-L35
+DeepFist · a radio amateur builds a Morse code decoder,four C++ helpers via Lyra-SDR,https://github.com/aethersdr/AetherSDR/blob/9040a4dd24d1992db8e7cf571ea8d20133d108a9/third_party/deepfist/README.md#L1-L5
+DeepFist · a radio amateur builds a Morse code decoder,Lyra-SDR,https://github.com/N8SDR1/Lyra-SDR-cpp/blob/fdb1120dba68e8876dbe61f66ce4a4f278760265/CREDITS.md#L144-L151
+uzi · an operations engineer automates issue handling,Vlad Mocanu,https://hai.wxs.ro/ai-stuff/co-authored-with-ai/
+uzi · an operations engineer automates issue handling,Mocanu's account,https://hai.wxs.ro/ai-stuff/uzi-dark-factory/
+uzi · an operations engineer automates issue handling,The earliest issue imported from GitLab,https://github.com/vtmocanu/uzi/issues/1
+uzi · an operations engineer automates issue handling,public snapshot,https://github.com/vtmocanu/uzi/commit/5605997770ad952f116f070b9b9f173c0af4adb4
+uzi · an operations engineer automates issue handling,running jobs on their own infrastructure,https://github.com/vtmocanu/uzi/issues/3915
+uzi · an operations engineer automates issue handling,decoupled issue tracking from source hosting,https://github.com/vtmocanu/uzi/pull/4175
+uzi · an operations engineer automates issue handling,December version,https://github.com/vtmocanu/uzi/releases/tag/v0.88.0-rc.4
+uzi · an operations engineer automates issue handling,YouTrack,https://github.com/vtmocanu/uzi/blob/72b6e7127cb09b36f900d7ef2096303062aac713/api/internal/issuetracker/youtrack.go#L46-L54
+uzi · an operations engineer automates issue handling,Asana,https://github.com/vtmocanu/uzi/blob/72b6e7127cb09b36f900d7ef2096303062aac713/api/internal/issuetracker/asana.go#L53-L62
+uzi · an operations engineer automates issue handling,One candidate,https://github.com/productowner-ro/uzi-fork/pull/5
+Prior experience,added the day-night boundary to a 3D globe,https://github.com/N8SDR1/SDRLoggerPlus/commit/67e6d92d28a1844ab0ad99312a927d2adae19bad
+Prior experience,Crier,https://github.com/N8SDR1/SDRLoggerPlus/pull/5
+Prior experience,Mocanu,https://github.com/gianlucam76/k8s-cleaner/pull/556
+Model training · Modal,integrated its new engine,https://github.com/modal-labs/spindle/pull/511
+Model training · Modal,version 0.1.17,https://github.com/modal-labs/spindle/releases/tag/v0.1.17
+Model training · Modal,Trainer interface,https://github.com/modal-labs/loom/pull/21
+Model training · Modal,saving optimizer state,https://github.com/modal-labs/loom/pull/22
+"Terminals · Ghostty, Neovim and Rex",Mitchell Hashimoto,https://mitchellh.com/writing/non-trivial-vibing
+"Terminals · Ghostty, Neovim and Rex",switch from libvterm to libghostty-vt,https://github.com/neovim/neovim/pull/43184
+"Terminals · Ghostty, Neovim and Rex","Rex, uses libghostty",https://www.superlogical.com/rex
+"Terminals · Ghostty, Neovim and Rex",Ghostty fixes,https://github.com/ghostty-org/ghostty/pull/15134
+Graphics · NoGraphicsAPI and tvox,added SDL3,https://github.com/sebbbi/NoGraphicsAPI/commit/f45c288a9eeee0be9c53e1d2453de802f29d391a
+Graphics · NoGraphicsAPI and tvox,switched to using Wayland and X11 directly,https://github.com/sebbbi/NoGraphicsAPI/commit/903f80d5beea1f3ebdc71e02b275d886492080f0
+Graphics · NoGraphicsAPI and tvox,replaced custom Metal rendering code with NoGraphicsAPI,https://github.com/tonadr1022/tvox/pull/1
+Graphics · NoGraphicsAPI and tvox,kept SDL3,https://github.com/tonadr1022/tvox/blob/37ba00f590a87adbe187415bc66996eee8f551ca/src/App.cpp#L28-L32
+Local inference · DwarfStar and Ollama,CUDA matrix multiplication kernels,https://github.com/antirez/ds4/blob/dd23541a2df726dae82fbba1cbb4fb233a6e5f02/cuda/mmq/VENDOR.md
+Local inference · DwarfStar and Ollama,2026-05-14 revision of llama.cpp,https://github.com/ggml-org/llama.cpp/commit/5c0e9468378eba6bf3cc1989ff5d62fbbe4d9e3a
+Local inference · DwarfStar and Ollama,returned to running GGUF models through llama-server,https://github.com/ollama/ollama/pull/16031
+Local inference · DwarfStar and Ollama,kernel import into DwarfStar,https://github.com/antirez/ds4/commit/0f62c620e8e60e2c9d3562cbce21ecd8eb1bbace
+"Browsers · FastRender, SWB and Ladybird",instructs agents to preserve its Taffy modifications,https://github.com/wilsonzlin/fastrender/blob/60c5d527f6f38d353fa893b73d6635bc9637c2eb/AGENTS.md#L14-L15
+"Browsers · FastRender, SWB and Ladybird",rules out Taffy,https://github.com/senko/swb/blob/07126da0a562bb5a753913ed7d87fb34e4bdae42/docs/adr/0003-dependency-policy.md#L20-L55
+"Browsers · FastRender, SWB and Ladybird",adapted part of Chromium,https://github.com/senko/swb/blob/605402dc68366d3695fd9d5d7c819740b6e5a0e5/crates/layout/src/grid/sizing.rs#L19-L23
+"Browsers · FastRender, SWB and Ladybird",author delegated coding to an agent,https://blog.senko.net/ai-is-building-me-a-web-browser
+"Browsers · FastRender, SWB and Ladybird",Andreas Kling led the port of part of the LibJS JavaScript engine to Rust,https://ladybird.org/posts/adopting-rust/
+"Browsers · FastRender, SWB and Ladybird",Ladybird's return from libxml2 to its own XML parser,https://github.com/LadybirdBrowser/ladybird/pull/14818
+Game physics · Concerto,switching from Rapier to Jolt,https://github.com/GuilhermeGSousa/concerto/pull/39
+Game physics · Concerto,lacked threading primitives required by Jolt,https://github.com/GuilhermeGSousa/concerto/blob/bdddb95a590d43e9455f64934155a5aaa956fc97/plans/physics-rapier-wasm.md#L9-L48
+Game physics · Concerto,restored Rapier for the browser,https://github.com/GuilhermeGSousa/concerto/pull/47
+Game physics · Concerto,kept Jolt for native builds,https://github.com/GuilhermeGSousa/concerto/blob/f697eff4a826bd2185f0c0c28e1c5560b5a57a55/crates/physics/src/lib.rs#L53-L68
+Game physics · Concerto,commit containing the return plan,https://github.com/GuilhermeGSousa/concerto/commit/bdddb95a590d43e9455f64934155a5aaa956fc97
+Data parsing · simdjson and ClickHouse,directly calls,https://github.com/ClickHouse/ClickHouse/blob/v26.12.3.7-stable/src/IO/readFloatText.cpp#L285
+Data parsing · simdjson and ClickHouse,8.3.2,https://github.com/ClickHouse/fast_float/blob/236eba4d6b11852e16bd5b0166a0319d65496e0a/include/fast_float/float_common.h#L19-L21
+Data parsing · simdjson and ClickHouse,calls,https://github.com/ClickHouse/simdjson/blob/be21d521a67a3265e856253d0b2616c3dca6202d/src/from_chars.cpp#L62
+Data parsing · simdjson and ClickHouse,copy of fast_float 8.2.10,https://github.com/ClickHouse/simdjson/blob/be21d521a67a3265e856253d0b2616c3dca6202d/include/simdjson/internal/fast_float.h#L1-L20
+Data parsing · simdjson and ClickHouse,simdjson discussion,https://github.com/simdjson/simdjson/pull/2825
+20 observations after maintenance announcements,Servo,https://github.com/servo/servo/blob/v0.1.0/components/script/dom/indexeddb/idbobjectstore.rs
+20 observations after maintenance announcements,package list,https://github.com/servo/servo/blob/v0.3.0/Cargo.lock
+20 deliberately selected replacements and reversals,ClickHouse,https://github.com/ClickHouse/ClickHouse/pull/121431
+20 deliberately selected replacements and reversals,uv,https://github.com/astral-sh/uv/pull/22203
+When custom code replaces a library,"Twist and Zhang, 2026",https://arxiv.org/html/2512.11589v2
+When custom code replaces a library,"Singla and Davis, 2026",https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.64/LIPIcs.ESEM.2026.64.pdf
+When custom code replaces a library,"Tang et al., 2022",https://arxiv.org/pdf/2209.02575
+Migrations and their costs,"He et al., 2021",https://2021.esec-fse.org/details/fse-2021-papers/40/A-Large-Scale-Empirical-Study-on-Java-Library-Migrations-Prevalence-Trends-and-Rat
+Migrations and their costs,"Miller et al., 2025",https://courtney-e-miller.github.io/papers/QuantifyingOSSDependencyAbandonmentResponse.pdf
+Migrations and their costs,"Google engineering account, 2024",https://www.research.google/blog/accelerating-code-migrations-with-ai/
+Does an expected future switch affect the initial decision?,"Larios-Vargas et al., 2020",https://arxiv.org/abs/2005.12574

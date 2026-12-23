@@ -1,0 +1,7 @@
+id,language,family,pool,url,opened,cutoff,rank
+N01,c,data,2,https://github.com/fluent/fluent-bit/issues/12296,2026-08-16T16:56:49Z,2026-11-14T16:56:49Z,64dfc86db9de88dffd3e2b0609fea688a5593da0ad1192211377405125648567
+N02,c,files,4,https://github.com/systemd/systemd/issues/43121,2026-07-23T07:33:26Z,2026-10-21T07:33:26Z,2a861fe3867ae67b36fd3d9e3bc1a0b31328383c94af70db9bdb1e064a0b9b3c
+N03,cpp,data,2,https://github.com/clickhouse/clickhouse/issues/112109,2026-07-27T14:11:13Z,2026-10-25T14:11:13Z,6eb481cd2146f2e8f378972bb0cc6caaf65a4524ac8f310bbc16e878d889be3a
+N04,cpp,files,2,https://github.com/godotengine/godot-proposals/issues/15334,2026-08-06T12:54:44Z,2026-11-04T12:54:44Z,6801c4553c167d604fc569e896391701d46881fb0b5c77449f71332203c61d88
+N05,rust,data,3,https://github.com/astral-sh/uv/issues/20786,2026-07-29T04:06:44Z,2026-10-27T04:06:44Z,0a74039a3f44f56115a1636163b703cc75a6b7efc0571fb17b33534cec9dc470
+N06,rust,files,3,https://github.com/servo/servo/issues/47012,2026-08-05T07:05:33Z,2026-11-03T07:05:33Z,922b53fc8335518b6165a69fa3c468f7cd66449abb282baae99ee4d53d400e99

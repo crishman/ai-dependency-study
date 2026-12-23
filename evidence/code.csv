@@ -1,0 +1,99 @@
+id,moment,file,pattern,first_lines
+N13,D90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/55a0b958048d464d87f26c83171df0aa7de046a1/src/Disks/DiskObjectStorage/MetadataStorages/PlainRewritable/Metadata/FsMetadata.cpp,Snapshot,3 12 23 47 62 65 68 74
+N13,tag,https://raw.githubusercontent.com/ClickHouse/ClickHouse/v26.11.28.15-stable/src/Disks/DiskObjectStorage/MetadataStorages/PlainRewritable/Metadata/FsMetadata.cpp,Snapshot,3 12 23 47 62 65 68 74
+N15,D90,https://raw.githubusercontent.com/BurntSushi/ripgrep/3fce3b5bb0236da2df6d99672afb8a719642eca7/crates/core/flags/defs.rs,--in0|in-zero,?
+N15,merge,https://raw.githubusercontent.com/BurntSushi/ripgrep/f831189dc54701fe93dd8764de2c28723e744293/crates/core/flags/defs.rs,--in0|in-zero,3483 3541 3553 3565 3577 3584 3595 3622
+N15,tag,https://raw.githubusercontent.com/BurntSushi/ripgrep/15.1.0/crates/core/flags/defs.rs,--in0|in-zero,?
+N15,tag,https://raw.githubusercontent.com/BurntSushi/ripgrep/15.2.0/crates/core/flags/defs.rs,--in0|in-zero,?
+N15,tag,https://raw.githubusercontent.com/BurntSushi/ripgrep/16.0.0/crates/core/flags/defs.rs,--in0|in-zero,3483 3541 3553 3565 3577 3584 3595 3622
+N17,D90,https://raw.githubusercontent.com/rust-lang/cargo/3c747ea3ead23951c1b43a5edfcbdb449135ddeb/src/compiler/trim_paths.rs,WS_REMAP_ENV|BOOTSTRAP_WS_REMAP,34 190 194
+N17,M90,https://raw.githubusercontent.com/rust-lang/cargo/741d534d29e4585f9efa8d324dff226cb8d6945a/src/compiler/trim_paths.rs,WS_REMAP_ENV|BOOTSTRAP_WS_REMAP,34 207 211
+N17,M90,https://raw.githubusercontent.com/rust-lang/cargo/7548a1caf165d2a8e7cfb2c924a3487657934162/src/compiler/trim_paths.rs,WS_REMAP_ENV|BOOTSTRAP_WS_REMAP,34 190 194
+N20,D90,https://raw.githubusercontent.com/python/cpython/4b3330813760a3e3c75cd03023d252742168683b/Modules/binascii.c,ignorechars,700 703 709 725 729 739 751 753
+N20,M90,https://raw.githubusercontent.com/python/cpython/1e7dfbce930d6abd4e5453961c4f0fe4c6ade08e/Modules/binascii.c,ignorechars,703 706 712 728 732 744 756 758
+N20,merge,https://raw.githubusercontent.com/python/cpython/7febbe6b600e63544d5e7000cf377eeead858a39/Modules/binascii.c,ignorechars,474 476 477 489 490 499 509 583
+N20,tag,https://raw.githubusercontent.com/python/cpython/v3.15.0/Modules/binascii.c,ignorechars,711 714 720 736 740 752 764 766
+N20,tag,https://raw.githubusercontent.com/python/cpython/v3.15.0a6/Modules/binascii.c,ignorechars,553 556 562 578 579 588 598 600
+N22,D90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/7581982e0a6af04ad953bb68ae151fefdfc1593f/src/Processors/Formats/Impl/ParquetBlockOutputFormat.cpp,SNAPPY|ParquetCompression,38 40 43 44 45 49 53 56
+N22,M90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/d3eb0805d44564fbbf093c5c1d39fbad532b0f59/src/Processors/Formats/Impl/ParquetBlockOutputFormat.cpp,SNAPPY|ParquetCompression,38 40 43 44 45 49 53 56
+N22,merge,https://raw.githubusercontent.com/ClickHouse/ClickHouse/71b6d6c6aef5ac6d7201f5be347db1181da38f41/src/Processors/Formats/Impl/ParquetBlockOutputFormat.cpp,SNAPPY|ParquetCompression,38 40 43 44 45 49 53 56
+N22,tag,https://raw.githubusercontent.com/ClickHouse/ClickHouse/v23.4.1.1943-stable/src/Processors/Formats/Impl/ParquetBlockOutputFormat.cpp,SNAPPY|ParquetCompression,38 40 43 44 45 49 53 56
+N25,merge,https://raw.githubusercontent.com/duckdb/duckdb/d1518bdfe8c28127a6bb56798c0576e2e76cc55a/src/common/local_file_system.cpp,"""\*\*""",837 840
+N25,tag,https://raw.githubusercontent.com/duckdb/duckdb/v0.8.0/src/common/local_file_system.cpp,"""\*\*""",826 829
+N26,D90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/8a28064ad4a0a6ec2d9b93f108de6e40fe20a36a/src/IO/parseDateTimeBestEffort.cpp,syslog|month.*day,326 327 339 350 376 405 452 574
+N26,M90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/462f4111de7691f4a4b2c85dabdcb8735dc54099/src/IO/parseDateTimeBestEffort.cpp,syslog|month.*day,326 327 339 350 376 405 452 574
+N26,merge,https://raw.githubusercontent.com/ClickHouse/ClickHouse/74cb79769bbaa0c4619ca7cb382e6e37c8c7d7b5/src/IO/parseDateTimeBestEffort.cpp,syslog|month.*day,326 327 339 350 376 405 452 574
+N26,tag,https://raw.githubusercontent.com/ClickHouse/ClickHouse/v23.7.1.2470-stable/src/IO/parseDateTimeBestEffort.cpp,syslog|month.*day,326 327 339 350 376 405 452 574
+N27,D90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/8a28064ad4a0a6ec2d9b93f108de6e40fe20a36a/src/Processors/Formats/Impl/CHColumnToArrowColumn.cpp,fixed_size_binary|FIXED_SIZE_BINARY,85 86 87 88 850 860
+N27,M90,https://raw.githubusercontent.com/ClickHouse/ClickHouse/c3af36915f049794a9c44c55ebb6a6bc950eadc8/src/Processors/Formats/Impl/CHColumnToArrowColumn.cpp,fixed_size_binary|FIXED_SIZE_BINARY,85 86 87 88 922 932
+N27,merge,https://raw.githubusercontent.com/ClickHouse/ClickHouse/2a3cb8b4ee568c7a33f86de4b3fb95549b8f1782/src/Processors/Formats/Impl/CHColumnToArrowColumn.cpp,fixed_size_binary|FIXED_SIZE_BINARY,775
+N27,tag,https://raw.githubusercontent.com/ClickHouse/ClickHouse/v23.3.1.2823-lts/src/Processors/Formats/Impl/CHColumnToArrowColumn.cpp,fixed_size_binary|FIXED_SIZE_BINARY,823 833
+N32,D90,https://raw.githubusercontent.com/apache/datafusion/bd705fe6bb6f018b71dc1f25409e45ec061fd6df/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N32,M90,https://raw.githubusercontent.com/apache/datafusion/9798fbcab1e04123f05e7692475e104310e0473a/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N32,merge,https://raw.githubusercontent.com/apache/datafusion/6dce728a3c7130ca3590a16f413c7c6ccb7209b7/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N32,tag,https://raw.githubusercontent.com/apache/datafusion/18.0.0/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N32,tag,https://raw.githubusercontent.com/apache/datafusion/19.0.0/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N32,tag,https://raw.githubusercontent.com/apache/datafusion/20.0.0/datafusion/substrait/src/serializer.rs,deserialize_bytes,55 58
+N34,D90,https://raw.githubusercontent.com/apache/datafusion/68bd113a74f045cd24d01418c92c83f2e3a18853/datafusion/core/src/execution/context.rs,DataFilePaths|impl.*DataFilePaths|TablePaths|impl.*Paths,124 127 132 138 144 150 723 747
+N34,M90,https://raw.githubusercontent.com/apache/datafusion/19af95253d990283be95544bf7d47530524b59d1/datafusion/core/src/execution/context.rs,DataFilePaths|impl.*DataFilePaths|TablePaths|impl.*Paths,130 133 138 144 150 156 806 830
+N34,merge,https://raw.githubusercontent.com/apache/datafusion/cfbb14d9c0b8f4a86ed12d716a55c1dba3791e8b/datafusion/core/src/execution/context.rs,DataFilePaths|impl.*DataFilePaths|TablePaths|impl.*Paths,109 112 117 123 129 135 667 691
+N34,tag,https://raw.githubusercontent.com/apache/datafusion/19.0.0/datafusion/core/src/execution/context.rs,DataFilePaths|impl.*DataFilePaths|TablePaths|impl.*Paths,109 112 117 123 129 135 667 691
+N34,tag,https://raw.githubusercontent.com/apache/datafusion/20.0.0/datafusion/core/src/execution/context.rs,DataFilePaths|impl.*DataFilePaths|TablePaths|impl.*Paths,114 117 122 128 134 140 681 705
+N35,D90,https://raw.githubusercontent.com/apache/datafusion/6ed655e4dc5ad89436ef94d1e441fdcf0ce8800e/datafusion/sql/src/parser.rs,Describe|DESCRIBE,84 86 100 101 190 213 216
+N35,M90,https://raw.githubusercontent.com/apache/datafusion/729586258fe6371e394b8b2caa4e1b55eccbf6c5/datafusion/sql/src/parser.rs,Describe|DESCRIBE,84 86 100 101 190 213 216
+N35,merge,https://raw.githubusercontent.com/apache/datafusion/ab00bc11835f98dd06fa1262d23db2ce1e53a154/datafusion/sql/src/parser.rs,Describe|DESCRIBE,81 83 97 98 187 210 213
+N35,tag,https://raw.githubusercontent.com/apache/datafusion/18.0.0/datafusion/sql/src/parser.rs,Describe|DESCRIBE,81 83 97 98 187 210 213
+N35,tag,https://raw.githubusercontent.com/apache/datafusion/19.0.0/datafusion/sql/src/parser.rs,Describe|DESCRIBE,81 83 97 98 187 210 213
+N35,tag,https://raw.githubusercontent.com/apache/datafusion/20.0.0/datafusion/sql/src/parser.rs,Describe|DESCRIBE,81 83 97 98 187 210 213
+N38,D90,https://raw.githubusercontent.com/systemd/systemd/52db3601bdb2bd667aa6e96f17b14889a8363cce/src/shared/install.c,UpheldBy|upheld_by,77 1086 1343 1448 2121 2748
+N38,M90,https://raw.githubusercontent.com/systemd/systemd/4419735822d72744dad1c76a57463561b332897a/src/shared/install.c,UpheldBy|upheld_by,77 1081 1338 1443 2116 2743
+N38,merge,https://raw.githubusercontent.com/systemd/systemd/0313c41068a362178190eac81f64b60223bb4c0c/src/shared/install.c,UpheldBy|upheld_by,77 1086 1343 1448 2121 2748
+N38,tag,https://raw.githubusercontent.com/systemd/systemd/v254/src/shared/install.c,UpheldBy|upheld_by,77 1086 1343 1448 2121 2748
+N39,tag,https://raw.githubusercontent.com/pandas-dev/pandas/v2.0.0/pandas/io/parsers/readers.py,date_format,266 268 549 615 672 729 786 855
+N40,D90,https://raw.githubusercontent.com/python/cpython/330a942b6303c889d0f42f23d5ae2b42af92ecc4/Lib/posixpath.py,def splitroot,138
+N40,M90,https://raw.githubusercontent.com/python/cpython/d2e2e53f733f8c8098035bbbc452bd1892796cb3/Lib/posixpath.py,def splitroot,138
+N40,merge,https://raw.githubusercontent.com/python/cpython/e5b08ddddf1099f04bf65e63017de840bd4b5980/Lib/posixpath.py,def splitroot,138
+N40,tag,https://raw.githubusercontent.com/python/cpython/v3.12.0/Lib/posixpath.py,def splitroot,138
+S04,M90,https://raw.githubusercontent.com/SignalK/SensESP/8e55e57878e8f8f156eb73a078888c877e31fac6/src/sensesp/system/crgb.h,struct CRGB,58
+S04,merge,https://raw.githubusercontent.com/SignalK/SensESP/51d69c895c6fbe183e184dbc71d049a7edc940fc/src/sensesp/system/crgb.h,struct CRGB,58
+S04,tag,https://raw.githubusercontent.com/SignalK/SensESP/v3.5.0/src/sensesp/system/crgb.h,struct CRGB,59
+S04,tag,https://raw.githubusercontent.com/SignalK/SensESP/v3.6.0/src/sensesp/system/crgb.h,struct CRGB,59
+S05,M90,https://raw.githubusercontent.com/tenzir/tenzir/0ea7024a7d7f1358fc3ee078e3cdddb4b1d133b0/libtenzir/src/concept/parseable/numeric/real.cpp,std::from_chars,26 73 75 79 93 99 124 126
+S05,merge,https://raw.githubusercontent.com/tenzir/tenzir/28ff0a89d1b139b22cacd7bcaf35526b9ac26449/libtenzir/src/concept/parseable/numeric/real.cpp,std::from_chars,26 73 75 79 93 99 124 126
+S05,tag,https://raw.githubusercontent.com/tenzir/tenzir/v7.0.0/libtenzir/src/concept/parseable/numeric/real.cpp,std::from_chars,26 73 75 79 93 99 124 126
+S06,M90,https://raw.githubusercontent.com/OpenMS/OpenMS/5e1973166740bb0d0203fa68353a75821fe73db0/src/openms/source/FORMAT/InspectOutfile.cpp,std::regex,1206 1207
+S06,merge,https://raw.githubusercontent.com/OpenMS/OpenMS/3f3445a86c1ef46f4fad1ac90abfc45f4d58b770/src/openms/source/FORMAT/InspectOutfile.cpp,std::regex,1205 1206
+S06,tag,https://raw.githubusercontent.com/OpenMS/OpenMS/v3.6.0/src/openms/source/FORMAT/InspectOutfile.cpp,std::regex,1201 1202
+S07,M90,https://raw.githubusercontent.com/pitchgrid-io/scalatrix/7812bca9bd0aa06fb49cf1cafe5e06b2c8b0df21/src/linear_solver.cpp,solve,1 8
+S07,merge,https://raw.githubusercontent.com/pitchgrid-io/scalatrix/bd70e0509bcc131d4652e7db1b9039b483e39ab3/src/linear_solver.cpp,solve,1 8
+S08,M90,https://raw.githubusercontent.com/timthirion/Quasivibe/89f5ea00dacfc03749cb176ec735f6e9ed6e888b/src/io/scene_parser.cpp,nlohmann|json::parse,4 7 21
+S08,merge,https://raw.githubusercontent.com/timthirion/Quasivibe/782d93646c43290c239f7ce3e6f0808722eb1257/src/io/scene_parser.cpp,nlohmann|json::parse,3 6 20
+S09,M90,https://raw.githubusercontent.com/BOINC/boinc/2a87d678774714bad9ee382ef5e5e9159f9014d7/samples/wrapper/wrapper.cpp,regex,92 122 398 524 528 530
+S09,merge,https://raw.githubusercontent.com/BOINC/boinc/530dd436187b4e053939bc82da168f03b115f973/samples/wrapper/wrapper.cpp,regex,92 122 398 524 528 530
+S09,tag,https://raw.githubusercontent.com/BOINC/boinc/client_release/8.2/8.2.4/samples/wrapper/wrapper.cpp,regex,93 123 398 526
+S10,M90,https://raw.githubusercontent.com/4C-multiphysics/4C/fda7eb15b592324bbcf3030ac9014d62ad2bf80e/src/mat/4C_mat_electrode.cpp,function_by_id|function.*evaluate|ocp.*function,155 157 253 255 358 360
+S10,merge,https://raw.githubusercontent.com/4C-multiphysics/4C/9bf154cff57eaf52f5634df6e05a47e2dd7e3cc9/src/mat/4C_mat_electrode.cpp,function_by_id|function.*evaluate|ocp.*function,154 156 252 254 357 359
+S10,tag,https://raw.githubusercontent.com/4C-multiphysics/4C/v2026.3.0/src/mat/4C_mat_electrode.cpp,function_by_id|function.*evaluate|ocp.*function,33 79 81 83 84 85 87 200
+S11,M90,https://raw.githubusercontent.com/davestj/scastd/d46cc55a96abe4a07445be25a02d428f58f70465/src/CurlClient.cpp,curl_easy_init,43
+S11,merge,https://raw.githubusercontent.com/davestj/scastd/2c346f18b03beaec1885a4f8574898dfe81fe96a/src/CurlWrapper.cpp,curl_easy_init,15
+S12,M90,https://raw.githubusercontent.com/Idein/gatekeeper/cd217622aa6e2855b89e9b1965c284fab6049bd5/src/connector.rs,Error::|ErrorKind::,54 55 107 111 112 123 125 126
+S12,merge,https://raw.githubusercontent.com/Idein/gatekeeper/fba0ee95335a6a4c56354b54b52c215d3d3a8c03/src/connector.rs,Error::|ErrorKind::,54 55 107 111 112 123 125 126
+S13,M90,https://raw.githubusercontent.com/johnhkchen/my-little-soda/83b9205b30e8b74e3287bce170a0fbc0de58f4a3/src/git/operations.rs,git2::,2 142 225 228 231 234 237 240
+S13,merge,https://raw.githubusercontent.com/johnhkchen/my-little-soda/12018f940631898891d80a2fd3e5985b2bef3066/src/git/operations.rs,git2::,2 126 202 205 208 211 214 217
+S13,tag,https://raw.githubusercontent.com/johnhkchen/my-little-soda/v0.1.0/src/git/operations.rs,git2::,2 127 210 213 216 219 222 225
+S14,M90,https://raw.githubusercontent.com/kpcyrd/apt-swarm/a83b8b13c2cb4c45f82979aa29fbeb5950754726/src/db/disk.rs,fs::read_dir|fs::OpenOptions,205 247
+S14,merge,https://raw.githubusercontent.com/kpcyrd/apt-swarm/ae2a7ea95e39dec0be27844172939e048a99c0c1/src/db/disk.rs,fs::read_dir|fs::OpenOptions,193 235
+S15,M90,https://raw.githubusercontent.com/anatoly-chichikov/checkers-rs/182fc3548e3b833a7b32c43978cf9d76e653858f/src/ai/genai_client.rs,genai::,1
+S15,merge,https://raw.githubusercontent.com/anatoly-chichikov/checkers-rs/0713ed76cd29ca8ea20796042242faf00ae273d9/src/ai/genai_client.rs,genai::,1
+S16,M90,https://raw.githubusercontent.com/inertialabsxyz/atar/a44d77ea4f24ef80c29a46c4938f3ea2b9748feb/vm/Cargo.toml,bs58|base64,26 31
+S16,M90,https://raw.githubusercontent.com/inertialabsxyz/atar/a44d77ea4f24ef80c29a46c4938f3ea2b9748feb/vm/src/syscalls.rs,bs58|base64,15 18 327 329 361
+S16,merge,https://raw.githubusercontent.com/inertialabsxyz/atar/56894010bfda707909d25a559df20fa81aaab523/src/syscalls.rs,STANDARD.encode|base64::,13 372
+S17,M90,https://raw.githubusercontent.com/mtklein/iv2d/6493146528f31b4d3e8e53cf5ea83e57b7240ff0/gold.c,pixels = malloc,83
+S17,merge,https://raw.githubusercontent.com/mtklein/iv2d/6493146528f31b4d3e8e53cf5ea83e57b7240ff0/gold.c,pixels = malloc,83
+S18,M90,https://raw.githubusercontent.com/ackmudhistoricalarchive/acktng/f2ede70f3ebf2c374d24d7faa49cea0c44607e0e/src/npc_dialogue.c,sockfd = socket,632
+S18,merge,https://raw.githubusercontent.com/ackmudhistoricalarchive/acktng/73f4a2dd9a9c9a9c1c2c53007bf4472a690210d4/src/npc_dialogue.c,sockfd = socket,627
+S19,M90,https://raw.githubusercontent.com/sonesuke/oboyu/5fac3b5add1b00f44666386008983037b6c13ac6/pyproject.toml,ftfy,36
+S19,M90,https://raw.githubusercontent.com/sonesuke/oboyu/5fac3b5add1b00f44666386008983037b6c13ac6/src/oboyu/crawler/japanese.py,ftfy|mojimoji,?
+S19,merge,https://raw.githubusercontent.com/sonesuke/oboyu/71b69fe47393e0fb1da33a69a17e692f87943e80/src/oboyu/crawler/japanese.py,ftfy|mojimoji,11 12 87 88 89 100 169 186
+S19,tag,https://raw.githubusercontent.com/sonesuke/oboyu/v0.1.0a4/src/oboyu/crawler/japanese.py,ftfy|mojimoji,?
+S20,merge,https://raw.githubusercontent.com/Roy-Kid/molpy/8e6169136a79f384e0421926f406de56a6025c3f/src/molpy/core/frame.py,xarray,2 11 22 60
