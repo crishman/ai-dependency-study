@@ -81,7 +81,7 @@ for link in doc.urls:
     assert link.startswith('https://') or (link.startswith('#') and link[1:] in doc.ids), link
 md = (root / 'REPORT.md').read_text(encoding='utf-8')
 links = re.findall(r'\]\(([^)]+)\)', md)
-refs = [r['url'] for r in table('references', 112)]
+refs = [r['url'] for r in table('references', 133)]
 assert refs == [u for u in links if u.startswith('https://')]
 assert set(refs) <= set(doc.urls)
 openms = 'https://github.com/OpenMS/OpenMS/pull/'
@@ -90,7 +90,7 @@ assert {u for u in refs if u.startswith(openms)} == {
 }
 headings = {'#' + line[3:].lower().replace(' ', '-') for line in md.splitlines() if line.startswith('## ')}
 assert all(u in headings or (root / u).is_file() for u in links if not u.startswith('https://'))
-print("Verified 80 histories, 57 repositories, 20 ADR/RFC, 16 Bun entries, 2 author histories and 112 citations.")
+print("Verified 80 histories, 57 repositories, 20 ADR/RFC, 16 Bun entries, 2 author histories and 133 citations.")
 
 
 def evidence(name, size):

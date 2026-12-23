@@ -72,10 +72,31 @@ Model training · Modal,integrated its new engine,https://github.com/modal-labs/
 Model training · Modal,version 0.1.17,https://github.com/modal-labs/spindle/releases/tag/v0.1.17
 Model training · Modal,Trainer interface,https://github.com/modal-labs/loom/pull/21
 Model training · Modal,saving optimizer state,https://github.com/modal-labs/loom/pull/22
-"Terminals · Ghostty, Neovim and Rex",Mitchell Hashimoto,https://mitchellh.com/writing/non-trivial-vibing
-"Terminals · Ghostty, Neovim and Rex",switch from libvterm to libghostty-vt,https://github.com/neovim/neovim/pull/43184
-"Terminals · Ghostty, Neovim and Rex","Rex, uses libghostty",https://www.superlogical.com/rex
-"Terminals · Ghostty, Neovim and Rex",Ghostty fixes,https://github.com/ghostty-org/ghostty/pull/15134
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",Mitchell Hashimoto,https://mitchellh.com/writing/non-trivial-vibing
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",switch from libvterm to libghostty-vt,https://github.com/neovim/neovim/pull/43184
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij","Rex, uses libghostty",https://www.superlogical.com/rex
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",Ghostty fixes,https://github.com/ghostty-org/ghostty/pull/15134
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",pinned both dependencies to specific revisions,https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L19-L21
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",five patches,https://github.com/umputun/agterm/tree/v0.48.0/scripts/ghostty-patches
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",Ghostty,https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L130-L132
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",twelve,https://github.com/umputun/agterm/tree/v0.48.0/scripts/zmx-patches
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",zmx,https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L169-L171
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",local patch to Ghostty’s Metal shader,https://github.com/umputun/agterm/blob/v0.48.0/scripts/ghostty-patches/0005-min-contrast-opaque-background.patch
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",pull request for the shader patch,https://github.com/umputun/agterm/pull/1171
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",since at least version 0.10.0,https://github.com/umputun/agterm/blob/v0.10.0/agterm/Ghostty/GhosttyApp.swift#L126
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",vte in 0.45.1,https://github.com/zellij-org/zellij/blob/v0.45.1/zellij-server/src/panes/terminal_pane.rs#L140
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",Zellij’s own parser,https://github.com/zellij-org/zellij/blob/v0.46.0/zellij-server/src/vt_parser.rs#L248-L279
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",0.46.0,https://github.com/zellij-org/zellij/blob/v0.46.0/zellij-server/src/panes/terminal_pane.rs#L141
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",series aimed at faster output and scrolling,https://github.com/zellij-org/zellij/pull/5815
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",server still fed bytes to the new parser,https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-server/src/panes/terminal_pane.rs#L258
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",alacritty_terminal,https://github.com/zellij-org/zellij/blob/v0.46.1/Cargo.lock#L67-L88
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",strip-ansi-escapes,https://github.com/zellij-org/zellij/blob/v0.46.1/Cargo.lock#L4664-L4671
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",graphical client,https://github.com/zellij-org/zellij/pull/5652
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",development dependency,https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-terminal/Cargo.toml#L76-L77
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",compare screen contents in tests,https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-terminal/src/testing/differential.rs#L563-L571
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",eight commit messages,https://github.com/zellij-org/zellij/pull/5815/commits
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",pull request description,https://github.com/zellij-org/zellij/pull/5178
+"Terminals · Ghostty, Neovim, Rex, agterm and Zellij",commit on the main branch,https://github.com/zellij-org/zellij/commit/f7c59bbdd082d8ddec81680286361c1b2020672e
 Graphics · NoGraphicsAPI and tvox,added SDL3,https://github.com/sebbbi/NoGraphicsAPI/commit/f45c288a9eeee0be9c53e1d2453de802f29d391a
 Graphics · NoGraphicsAPI and tvox,switched to using Wayland and X11 directly,https://github.com/sebbbi/NoGraphicsAPI/commit/903f80d5beea1f3ebdc71e02b275d886492080f0
 Graphics · NoGraphicsAPI and tvox,replaced custom Metal rendering code with NoGraphicsAPI,https://github.com/tonadr1022/tvox/pull/1

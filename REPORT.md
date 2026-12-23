@@ -135,7 +135,7 @@ What changes when a team switches libraries or writes its own code? Some project
 | Domain | What changed | Evidence of AI involvement |
 |---|---|---|
 | Model training | Modal added a second engine and kept the old default. | Training interface and optimizer state in Loom. |
-| Terminals | Ghostty retained its updater. Neovim switched terminal engines. | The Ghostty update UI, tests for two bugs found in Rex and four Neovim commits. |
+| Terminals | Ghostty kept Sparkle. Neovim switched engines. agterm patched its dependencies. Zellij replaced the parser for terminal control sequences on its server. | Ghostty’s update UI, tests for bugs found in Rex, four Neovim commits and one agterm patch. Unknown for Zellij’s parser. |
 | Graphics | NoGraphicsAPI dropped SDL3 from Linux examples. tvox kept it. | Both changes to the examples credit Codex. In tvox the only clue is a branch name. |
 | Local inference | DwarfStar copied parts of llama.cpp. Ollama returned to an existing server. | Claude received credit for the DwarfStar import. Its role in Ollama's decision is unknown. |
 | Browsers | FastRender retained Taffy. SWB adapted code from Chromium. | Instructions to agents and work on LibJS in Ladybird. |
@@ -148,11 +148,21 @@ What changes when a team switches libraries or writes its own code? Some project
 
 **AI involvement.** Claude Code received credit for the [Trainer interface](https://github.com/modal-labs/loom/pull/21) and [saving optimizer state](https://github.com/modal-labs/loom/pull/22). Spindle calls Trainer during training. These changes do not identify who proposed adopting Loom in Spindle.
 
-### Terminals · Ghostty, Neovim and Rex
+### Terminals · Ghostty, Neovim, Rex, agterm and Zellij
 
 **Ghostty kept its update library. Neovim replaced the engine behind its embedded terminal.** For macOS updates in Ghostty, [Mitchell Hashimoto](https://mitchellh.com/writing/non-trivial-vibing) asked an agent to build a UI on top of the existing Sparkle integration. Neovim's [switch from libvterm to libghostty-vt](https://github.com/neovim/neovim/pull/43184) landed on the main branch after version 0.13.0. A release containing the switch could not be confirmed by 2026-12-22.
 
 **AI involvement.** Four Neovim commits are marked AI-assisted. They do not identify who proposed the switch. Another terminal, [Rex, uses libghostty](https://www.superlogical.com/rex). An upgrade in Rex exposed two bugs. In the [Ghostty fixes](https://github.com/ghostty-org/ghostty/pull/15134), Hashimoto credited Opus with helping write tests. No public Rex client source was available to assess AI's role in developing the client.
+
+**agterm maintained local patches to Ghostty and zmx.** The macOS build for agterm 0.48.0 [pinned both dependencies to specific revisions](https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L19-L21). Ghostty handles terminal emulation and zmx keeps sessions alive. The setup script applied [five patches](https://github.com/umputun/agterm/tree/v0.48.0/scripts/ghostty-patches) to [Ghostty](https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L130-L132) and [twelve](https://github.com/umputun/agterm/tree/v0.48.0/scripts/zmx-patches) to [zmx](https://github.com/umputun/agterm/blob/v0.48.0/scripts/setup.sh#L169-L171). A [local patch to Ghostty’s Metal shader](https://github.com/umputun/agterm/blob/v0.48.0/scripts/ghostty-patches/0005-min-contrast-opaque-background.patch) made it treat the theme background as opaque when calculating minimum text contrast in translucent windows.
+
+**AI involvement.** Contributor bondarslavik credited Claude Code in the [pull request for the shader patch](https://github.com/umputun/agterm/pull/1171), which umputun merged. The project had used Ghostty [since at least version 0.10.0](https://github.com/umputun/agterm/blob/v0.10.0/agterm/Ghostty/GhosttyApp.swift#L126). The credit does not establish who chose Ghostty.
+
+**Zellij replaced the parser for terminal control sequences on its server.** The server switched from [vte in 0.45.1](https://github.com/zellij-org/zellij/blob/v0.45.1/zellij-server/src/panes/terminal_pane.rs#L140) to [Zellij’s own parser](https://github.com/zellij-org/zellij/blob/v0.46.0/zellij-server/src/vt_parser.rs#L248-L279) in [0.46.0](https://github.com/zellij-org/zellij/blob/v0.46.0/zellij-server/src/panes/terminal_pane.rs#L141). The maintainer made the change as part of a [series aimed at faster output and scrolling](https://github.com/zellij-org/zellij/pull/5815). The reported speedup covered the entire series.
+
+In 0.46.1 the [server still fed bytes to the new parser](https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-server/src/panes/terminal_pane.rs#L258). Cargo.lock still listed two versions of vte, one through [alacritty_terminal](https://github.com/zellij-org/zellij/blob/v0.46.1/Cargo.lock#L67-L88) and another through [strip-ansi-escapes](https://github.com/zellij-org/zellij/blob/v0.46.1/Cargo.lock#L4664-L4671). Zellij’s [graphical client](https://github.com/zellij-org/zellij/pull/5652) used alacritty_terminal as a [development dependency](https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-terminal/Cargo.toml#L76-L77) to [compare screen contents in tests](https://github.com/zellij-org/zellij/blob/v0.46.1/zellij-terminal/src/testing/differential.rs#L563-L571). The lockfile alone cannot identify which parser handles the server’s input.
+
+**AI involvement.** Neither the pull request for the parser change nor its [eight commit messages](https://github.com/zellij-org/zellij/pull/5815/commits) explicitly credited AI. Whether AI helped replace the parser remains unknown. A separate plugin fix illustrates the limits of a search confined to the main branch. Its [pull request description](https://github.com/zellij-org/zellij/pull/5178) credited Claude Code, but the [commit on the main branch](https://github.com/zellij-org/zellij/commit/f7c59bbdd082d8ddec81680286361c1b2020672e) omitted that credit.
 
 ### Graphics · NoGraphicsAPI and tvox
 
